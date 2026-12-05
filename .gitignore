@@ -1,0 +1,8 @@
+cat << 'EOF' > .gitignore
+*.class
+bin/
+target/
+out/
+.vscode/
+.idea/
+EOF
