@@ -15,10 +15,16 @@ public class OuvirServidor implements Runnable{
     }
     @Override 
     public void run() {
+        try{
         while(ativo.get() && entradaserver.hasNextLine()){
             String linha = entradaserver.nextLine();
             System.out.println(linha);
         }
+        }catch(IllegalStateException e){
+
+        }finally{
+
         ativo.set(false);
     }
+}
 }
