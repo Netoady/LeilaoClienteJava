@@ -9,7 +9,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 public class Cliente {
     public static void main(String[] args){
 
-        String host = "?.?.?.?";
+        String host = "10.120.13.239";
         int porta = 12345;
         AtomicBoolean ativo = new AtomicBoolean(true);
 
