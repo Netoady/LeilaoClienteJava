@@ -6,9 +6,6 @@ import java.net.Socket;
 import java.util.Scanner;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-import src.MenuCliente;
-import src.OuvirServidor;
-
 public class Cliente {
     public static void main(String[] args){
 

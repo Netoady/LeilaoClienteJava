@@ -39,7 +39,7 @@ public class MenuCliente {
                 System.out.println("Saindo do programa...");
                 break;
             }
-            
+
             saidaServer.println(entrada);
 
             if (entrada.equalsIgnoreCase("SAIR")){
