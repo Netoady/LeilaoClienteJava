@@ -76,9 +76,10 @@ public class MenuCliente {
     }
 
     public void Iniciar(){
-        Menu();
 
-        while(ativo.get() && escreve.hasNextLine()){
+        while(ativo.get()){
+            Menu();
+
             String entrada = lerLinha();
             if (entrada == null){
                 break;
